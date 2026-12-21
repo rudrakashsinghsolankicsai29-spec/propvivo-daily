@@ -1,0 +1,16 @@
+C:\propvivo daily\bin\Debug\net11.0\propvivo daily.exe
+C:\propvivo daily\bin\Debug\net11.0\propvivo daily.deps.json
+C:\propvivo daily\bin\Debug\net11.0\propvivo daily.runtimeconfig.json
+C:\propvivo daily\bin\Debug\net11.0\propvivo daily.runtimeconfig.dev.json
+C:\propvivo daily\bin\Debug\net11.0\propvivo daily.dll
+C:\propvivo daily\bin\Debug\net11.0\propvivo daily.pdb
+C:\propvivo daily\obj\Debug\net11.0\propvivo daily.GeneratedMSBuildEditorConfig.editorconfig
+C:\propvivo daily\obj\Debug\net11.0\propvivo daily.AssemblyInfoInputs.cache
+C:\propvivo daily\obj\Debug\net11.0\propvivo daily.AssemblyInfo.cs
+C:\propvivo daily\obj\Debug\net11.0\propvivo daily.csproj.CoreCompileInputs.cache
+C:\propvivo daily\obj\Debug\net11.0\propvivo daily.dll
+C:\propvivo daily\obj\Debug\net11.0\refint\propvivo daily.dll
+C:\propvivo daily\obj\Debug\net11.0\propvivo daily.pdb
+C:\propvivo daily\obj\Debug\net11.0\propvivo daily.genruntimeconfig.cache
+C:\propvivo daily\obj\Debug\net11.0\ref\propvivo daily.dll
+C:\propvivo daily\obj\Debug\net11.0\propvivo.2361A543.Up2Date
