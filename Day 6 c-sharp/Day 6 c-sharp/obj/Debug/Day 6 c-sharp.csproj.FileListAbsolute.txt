@@ -1,0 +1,7 @@
+C:\propvivo daily\Day 6 c-sharp\Day 6 c-sharp\bin\Debug\Day 6 c-sharp.exe.config
+C:\propvivo daily\Day 6 c-sharp\Day 6 c-sharp\bin\Debug\Day 6 c-sharp.exe
+C:\propvivo daily\Day 6 c-sharp\Day 6 c-sharp\bin\Debug\Day 6 c-sharp.pdb
+C:\propvivo daily\Day 6 c-sharp\Day 6 c-sharp\obj\Debug\Day 6 c-sharp.csproj.AssemblyReference.cache
+C:\propvivo daily\Day 6 c-sharp\Day 6 c-sharp\obj\Debug\Day 6 c-sharp.csproj.CoreCompileInputs.cache
+C:\propvivo daily\Day 6 c-sharp\Day 6 c-sharp\obj\Debug\Day 6 c-sharp.exe
+C:\propvivo daily\Day 6 c-sharp\Day 6 c-sharp\obj\Debug\Day 6 c-sharp.pdb
