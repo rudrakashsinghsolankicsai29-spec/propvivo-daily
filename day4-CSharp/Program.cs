@@ -84,4 +84,3 @@ foreach (var entry in studentScore)
 {
     Console.WriteLine($"{entry.Key}: {entry.Value}");
 }
-
